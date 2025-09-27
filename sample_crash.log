@@ -1,0 +1,16 @@
+
+2025-09-20 10:12:01.123 FATAL EXCEPTION: main
+java.lang.NullPointerException: Attempt to read field...
+    at com.example.app.MainActivity.onCreate(MainActivity.java:45)
+    at android.app.Activity.performCreate(Activity.java:8000)
+    at android.app.Instrumentation.callActivityOnCreate(Instrumentation.java:1300)
+
+2025-09-21 11:05:02.456 Fatal signal 11 (SIGSEGV), code 1, fault addr 0x0 in tid 1234
+#00 pc 0001a2b4  /system/lib/libc.so (strlen+20)
+#01 pc 0002b3c8  /data/app/com.example.app/lib/arm/libnative.so (do_work+88)
+#02 pc 0002b4d0  /data/app/com.example.app/lib/arm/libnative.so (Java_com_example_Native_doWork+44)
+
+2025-09-22 09:00:00.000 FATAL EXCEPTION: Thread-2
+java.lang.IllegalStateException: Something bad
+    at com.example.app.Worker.run(Worker.java:22)
+    at java.lang.Thread.run(Thread.java:923)
